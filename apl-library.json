@@ -1,0 +1,20 @@
+{
+  "name": "boss_agent_cli",
+  "package": "boss-agent-cli",
+  "version": "1.0.0",
+  "title": "مكتبة boss_agent_cli — مكتبة boss_agent_cli للغة APL للغة APL",
+  "description": "مكتبة boss_agent_cli للغة APL. كلمات عربية للغة APL تلف حزمة boss_agent_cli.",
+  "entry": "boss_agent_cli_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "boss-agent-cli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "boss_agent_cli"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-boss_agent_cli"
+}
